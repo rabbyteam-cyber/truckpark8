@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"/>
+<title>TruckPark</title>
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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"/>
+<link rel="apple-touch-icon" sizes="152x152" href="data:image/png;base64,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"/>
+<link rel="apple-touch-icon" sizes="120x120" href="data:image/png;base64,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"/>
+<link rel="apple-touch-icon" href="data:image/png;base64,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"/>
+<link rel="icon" type="image/png" href="data:image/png;base64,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"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="TruckPark"/>
+<meta name="theme-color" content="#1a0800"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f7f2ea;color:#1a0e00;min-height:100vh;display:flex;flex-direction:column}
+body.night{background:#1a0800;color:#fff8e8}
+
+/* HEADER */
+.header{background:#fff9f2;border-bottom:2px solid #EF9B0F;padding:0 16px;display:flex;align-items:center;justify-content:space-between;height:54px;flex-shrink:0;position:sticky;top:0;z-index:100}
+body.night .header{background:#2a1000;border-bottom-color:#EF9B0F}
+.logo{font-size:20px;font-weight:900;letter-spacing:-0.02em}
+.logo span{color:#EF9B0F}
+.gps-btn{background:#EF9B0F;color:#fff;border:none;border-radius:20px;padding:6px 12px;font-size:12px;font-weight:700;cursor:pointer}
+.theme-btn{background:none;border:1px solid #EF9B0F;border-radius:8px;padding:5px 8px;font-size:14px;cursor:pointer;margin-left:6px}
+
+/* NAV */
+.nav{background:#fff9f2;display:flex;border-bottom:1px solid #e0d5c5;flex-shrink:0}
+body.night .nav{background:#2a1000;border-bottom-color:#3d1e00}
+.nav-btn{flex:1;background:none;border:none;border-bottom:3px solid transparent;color:#9a7040;padding:10px 4px;font-size:11px;font-weight:700;cursor:pointer;text-align:center}
+body.night .nav-btn{color:#8a5020}
+.nav-btn.active{color:#EF9B0F;border-bottom-color:#EF9B0F}
+
+/* CONTENT */
+.content{flex:1;overflow-y:auto}
+.pane{display:none;padding:14px}
+.pane.active{display:block}
+
+/* CARDS */
+.card{background:#fff9f2;border:1px solid #c8b898;border-radius:12px;padding:14px;margin-bottom:10px}
+body.night .card{background:#3d1e00;border-color:#7a3d00}
+.card-title{font-weight:800;font-size:15px;margin-bottom:4px}
+.card-sub{color:#9a7040;font-size:12px;margin-bottom:10px}
+body.night .card-sub{color:#8a5020}
+
+/* BOUTONS FINDER */
+.finder-btn{width:100%;border:none;border-radius:14px;padding:16px 14px;font-size:15px;font-weight:700;font-family:Arial,sans-serif;cursor:pointer;display:flex;align-items:center;gap:14px;margin-bottom:10px;text-align:left;color:#fff}
+.finder-btn .btn-icon{font-size:30px;flex-shrink:0}
+.finder-btn .btn-text{font-size:14px;font-weight:700}
+.finder-btn .btn-sub{font-size:11px;font-weight:400;opacity:.85;margin-top:2px}
+
+/* CHAT */
+.chat-messages{background:#f0e8d8;border-radius:12px;padding:12px;min-height:280px;max-height:350px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+body.night .chat-messages{background:#2a1000}
+.chat-row{display:flex;flex-direction:column}
+.chat-row.me{align-items:flex-end}
+.chat-bubble{max-width:82%;padding:9px 12px;border-radius:12px;font-size:14px;line-height:1.4}
+.chat-bubble.other{background:#fff9f2;border:1px solid #c8b898;border-radius:12px 12px 12px 2px}
+body.night .chat-bubble.other{background:#3d1e00;border-color:#7a3d00;color:#fff8e8}
+.chat-bubble.mine{background:#EF9B0F;color:#fff;border-radius:12px 12px 2px 12px}
+.chat-name{font-size:10px;color:#9a7040;margin-bottom:2px}
+.chat-input-row{display:flex;gap:8px}
+.chat-input{flex:1;border:1px solid #c8b898;border-radius:10px;padding:10px 12px;font-size:14px;font-family:Arial,sans-serif;background:#fff9f2;color:#1a0e00}
+body.night .chat-input{background:#2a1000;border-color:#7a3d00;color:#fff8e8}
+.chat-send{background:#EF9B0F;color:#fff;border:none;border-radius:10px;padding:10px 16px;font-size:18px;cursor:pointer}
+
+/* PROFIL */
+.profil-avatar{width:68px;height:68px;background:#EF9B0F;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900;color:#fff}
+.profil-name{font-size:20px;font-weight:800;text-align:center;margin-bottom:4px}
+.profil-email{color:#9a7040;font-size:13px;text-align:center;margin-bottom:16px}
+.form-input{width:100%;border:1px solid #c8b898;border-radius:10px;padding:11px 14px;font-size:14px;font-family:Arial,sans-serif;background:#fff9f2;color:#1a0e00;margin-bottom:8px}
+body.night .form-input{background:#2a1000;border-color:#7a3d00;color:#fff8e8}
+.btn-main{width:100%;background:#EF9B0F;color:#fff;border:none;border-radius:10px;padding:13px;font-size:15px;font-weight:700;cursor:pointer;margin-bottom:8px}
+.btn-sec{width:100%;background:transparent;color:#EF9B0F;border:1px solid #EF9B0F;border-radius:10px;padding:11px;font-size:14px;font-weight:600;cursor:pointer;margin-bottom:8px}
+.btn-danger{width:100%;background:transparent;color:#f87171;border:1px solid #f87171;border-radius:10px;padding:11px;font-size:14px;font-weight:600;cursor:pointer}
+.sec-label{font-size:10px;font-weight:700;letter-spacing:.1em;color:#9a7040;margin-bottom:10px}
+body.night .sec-label{color:#8a5020}
+
+/* MSG */
+.msg{padding:10px 14px;border-radius:8px;font-size:13px;font-weight:600;margin-bottom:10px;display:none}
+.msg.ok{background:#16a34a22;color:#16a34a;border:1px solid #16a34a}
+.msg.err{background:#ef444422;color:#ef4444;border:1px solid #ef4444}
+
+/* RAYON SELECTOR */
+.rayon-bar{background:#fff9f2;border-bottom:1px solid #e0d5c5;padding:8px 14px;display:flex;align-items:center;gap:8px;flex-shrink:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+body.night .rayon-bar{background:#2a1000;border-bottom-color:#3d1e00}
+.rayon-lbl{color:#9a7040;font-size:12px;font-weight:700;white-space:nowrap;flex-shrink:0}
+body.night .rayon-lbl{color:#8a5020}
+.rayon-btn{background:#f0e8d8;border:1px solid #c8b898;border-radius:20px;padding:5px 13px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;flex-shrink:0;font-family:Arial,sans-serif;color:#6b4a20}
+body.night .rayon-btn{background:#3d1e00;border-color:#7a3d00;color:#d4a060}
+.rayon-btn.active{background:#EF9B0F;border-color:#EF9B0F;color:#fff}
+
+/* BOTTOM SHEET */
+.bs-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:800}
+.bs-sheet{display:none;position:fixed;bottom:0;left:0;right:0;height:88vh;background:#fff9f2;border-radius:20px 20px 0 0;z-index:801;flex-direction:column;transform:translateY(100%);transition:transform .3s ease}
+body.night .bs-sheet{background:#1a0800}
+.bs-sheet.open{transform:translateY(0)}
+.bs-handle{padding:12px;text-align:center;cursor:pointer;flex-shrink:0}
+.bs-handle-bar{width:40px;height:4px;background:#c8b898;border-radius:2px;margin:0 auto}
+.bs-header{padding:8px 16px 12px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #c8b898;flex-shrink:0}
+body.night .bs-header{border-bottom-color:#3d1e00}
+.bs-title{font-weight:800;font-size:15px}
+.bs-close{background:#f0e8d8;border:none;border-radius:8px;padding:6px 12px;font-size:13px;font-weight:700;cursor:pointer}
+body.night .bs-close{background:#3d1e00;color:#fff8e8}
+.bs-iframe{flex:1;border:none;width:100%}
+
+/* FUEL PRICES */
+.fuel-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:12px}
+.fuel-box{border-radius:10px;padding:10px;text-align:center;background:#f0e8d8;border:1px solid #c8b898}
+body.night .fuel-box{background:#2a1000;border-color:#7a3d00}
+.fuel-val{font-size:20px;font-weight:900;line-height:1.2}
+.fuel-lbl{font-size:9px;font-weight:700;letter-spacing:.05em;margin-bottom:3px}
+.fuel-unit{font-size:10px;color:#9a7040}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+.spinner{display:inline-block;width:16px;height:16px;border:2px solid #EF9B0F;border-top-color:transparent;border-radius:50%;animation:spin .8s linear infinite;vertical-align:middle;margin-right:8px}
+</style>
+</head>
+<body>
+
+<!-- ÉCRAN INSCRIPTION (première fois) -->
+<div id="screen-register" style="display:none;position:fixed;inset:0;background:linear-gradient(160deg,#1a0800,#2a1000 60%,#1a0500);z-index:999;flex-direction:column;align-items:center;justify-content:center;padding:30px">
+  <div style="width:100%;max-width:360px;text-align:center">
+    <div style="font-size:64px;margin-bottom:12px">🚛</div>
+    <div style="font-family:Arial,sans-serif;font-size:38px;font-weight:900;color:#fff;margin-bottom:4px">TRUCK<span style="color:#EF9B0F">PARK</span></div>
+    <div style="color:#b07030;font-size:13px;letter-spacing:.1em;margin-bottom:30px">PARKING · CARBURANT · FRANCE</div>
+    <div style="background:#2a1000;border-radius:16px;padding:24px;border:1px solid #7a3d00">
+      <div style="color:#fff8e8;font-weight:700;font-size:18px;margin-bottom:6px">Bienvenue ! 👋</div>
+      <div style="color:#b07030;font-size:13px;margin-bottom:20px">Entre ton prénom pour commencer</div>
+      <input id="reg-prenom" type="text" placeholder="Ton prénom" maxlength="20"
+        style="width:100%;background:#1a0800;border:2px solid #EF9B0F;border-radius:10px;padding:14px;color:#fff8e8;font-size:16px;font-family:Arial,sans-serif;text-align:center;margin-bottom:14px"/>
+      <button onclick="doRegister()"
+        style="width:100%;background:#EF9B0F;color:#fff;border:none;border-radius:10px;padding:15px;font-size:16px;font-weight:700;cursor:pointer;font-family:Arial,sans-serif">
+        ✅ Commencer
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ÉCRAN BIENVENUE (retour sur l'app) -->
+<div id="screen-welcome" style="display:none;position:fixed;inset:0;background:linear-gradient(160deg,#1a0800,#2a1000 60%,#1a0500);z-index:999;flex-direction:column;align-items:center;justify-content:center;padding:30px">
+  <div style="text-align:center">
+    <div style="font-size:72px;margin-bottom:16px">🚛</div>
+    <div style="font-family:Arial,sans-serif;font-size:38px;font-weight:900;color:#fff;margin-bottom:8px">TRUCK<span style="color:#EF9B0F">PARK</span></div>
+    <div id="welcome-msg" style="color:#EF9B0F;font-size:22px;font-weight:700;margin-bottom:6px"></div>
+    <div style="color:#b07030;font-size:14px;margin-bottom:30px">Bonne route ! 🛣️</div>
+    <button onclick="enterApp()"
+      style="background:#EF9B0F;color:#fff;border:none;border-radius:12px;padding:16px 40px;font-size:17px;font-weight:700;cursor:pointer;font-family:Arial,sans-serif">
+      ▶ Entrer dans l'appli
+    </button>
+  </div>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="logo">🚛 TRUCK<span>PARK</span></div>
+  <div style="display:flex;align-items:center;gap:6px">
+    <button class="gps-btn" id="gps-btn">📍 GPS</button>
+    <button class="theme-btn" id="theme-btn">☀️</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<div class="nav">
+  <button class="nav-btn active" data-pane="finder">🔍 Finder</button>
+  <button class="nav-btn" data-pane="parkings">🅿️ Parkings</button>
+  <button class="nav-btn" data-pane="as24">⛽ AS 24</button>
+  <button class="nav-btn" data-pane="chat">🤝 Chat</button>
+  <button class="nav-btn" data-pane="profil">👤 Profil</button>
+</div>
+
+<!-- RAYON -->
+<div class="rayon-bar">
+  <span class="rayon-lbl">📍 Rayon :</span>
+  <button class="rayon-btn active" onclick="setRayon(10,this)">10 km</button>
+  <button class="rayon-btn" onclick="setRayon(20,this)">20 km</button>
+  <button class="rayon-btn" onclick="setRayon(30,this)">30 km</button>
+  <button class="rayon-btn" onclick="setRayon(40,this)">40 km</button>
+  <button class="rayon-btn" onclick="setRayon(50,this)">50 km</button>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+  <!-- FINDER -->
+  <div class="pane active" id="pane-finder">
+    <div class="card" style="margin-bottom:14px;background:#EF9B0F;border-color:#EF9B0F">
+      <div class="card-title" style="color:#fff">🔍 Recherche rapide</div>
+      <div class="card-sub" style="color:#fff3d0">Appuie sur un bouton → Google Maps s'ouvre<br>
+      Pour revenir → appuie sur <strong style="color:#fff">◀ Retour</strong> en haut à gauche de Safari</div>
+    </div>
+    <button class="finder-btn" style="background:#EF9B0F" onclick="openMaps('AS 24 station carburant poids lourd')">
+      <span class="btn-icon">⛽</span>
+      <div><div class="btn-text">Station AS 24 près de moi</div><div class="btn-sub">Toutes les stations AS 24</div></div>
+    </button>
+    <button class="finder-btn" style="background:#3b82f6" onclick="openMaps('parking poids lourd camion')">
+      <span class="btn-icon">🅿️</span>
+      <div><div class="btn-text">Parking poids lourd</div><div class="btn-sub">Tous les parkings PL autour de toi</div></div>
+    </button>
+    <button class="finder-btn" style="background:#16a34a" onclick="openMaps('aire de repos poids lourd autoroute')">
+      <span class="btn-icon">🛣️</span>
+      <div><div class="btn-text">Aire de repos</div><div class="btn-sub">Aires et aires de service</div></div>
+    </button>
+    <button class="finder-btn" style="background:#7c3aed" onclick="openMaps('station carburant diesel poids lourd')">
+      <span class="btn-icon">🚛</span>
+      <div><div class="btn-text">Toutes stations carburant PL</div><div class="btn-sub">Total, Shell, DKV, UTA, AS24…</div></div>
+    </button>
+    <button class="finder-btn" style="background:#0891b2" onclick="openMaps('AdBlue poids lourd station')">
+      <span class="btn-icon">🔌</span>
+      <div><div class="btn-text">Station AdBlue</div><div class="btn-sub">Stations équipées AdBlue</div></div>
+    </button>
+    <div class="card">
+      <div class="sec-label">🌐 SITE OFFICIEL AS 24</div>
+      <button class="btn-main" onclick="window.location.href='https://network.as24.com/station_finder.html'">
+        🔗 Ouvrir network.as24.com
+      </button>
+    </div>
+  </div>
+
+  <!-- PARKINGS -->
+  <div class="pane" id="pane-parkings">
+    <div class="card">
+      <div class="card-title">🅿️ Parkings Poids Lourds</div>
+      <div class="card-sub">Recherche les parkings autour de ta position GPS</div>
+      <button class="btn-main" onclick="openMaps('parking poids lourd camion')">🗺️ Voir sur Google Maps</button>
+      <button class="btn-sec" onclick="openMaps('aire de repos autoroute poids lourd')">🛣️ Voir les Aires de repos</button>
+      <button class="btn-sec" onclick="openMaps('parking sécurisé camion gardé')">👮 Parkings sécurisés / gardés</button>
+    </div>
+    <div class="card">
+      <div class="card-title">ℹ️ Infos pratiques</div>
+      <div style="font-size:13px;color:#9a7040;line-height:1.6">
+        • Rayon de recherche : basé sur ta position GPS<br>
+        • Les parkings affichés incluent les aires PL, parkings privés et publics<br>
+        • Clique sur un marqueur pour voir les détails
+      </div>
+    </div>
+  </div>
+
+  <!-- AS 24 -->
+  <div class="pane" id="pane-as24">
+    <div class="card">
+      <div class="card-title">⛽ Stations AS 24</div>
+      <div class="card-sub">Réseau de stations carburant réservé aux professionnels</div>
+      <button class="btn-main" onclick="openMaps('AS 24 station essence poids lourd')">📍 Trouver une AS 24 près de moi</button>
+      <button class="btn-sec" onclick="window.location.href='https://network.as24.com/station_finder.html'">🌐 Localisateur officiel AS 24</button>
+    </div>
+    <div class="card">
+      <div class="card-title">⛽ Prix carburant</div>
+      <div class="card-sub">Prix moyens nationaux du gazole</div>
+      <div id="fuel-content">
+        <button class="btn-main" id="fuel-btn" onclick="loadFuel()">🔄 Charger les prix</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="sec-label">SERVICES AS 24</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <span style="background:#EF9B0F22;border:1px solid #EF9B0F;border-radius:8px;padding:5px 10px;font-size:12px;color:#EF9B0F;font-weight:600">💳 Carte AS 24</span>
+        <span style="background:#EF9B0F22;border:1px solid #EF9B0F;border-radius:8px;padding:5px 10px;font-size:12px;color:#EF9B0F;font-weight:600">🔌 AdBlue</span>
+        <span style="background:#EF9B0F22;border:1px solid #EF9B0F;border-radius:8px;padding:5px 10px;font-size:12px;color:#EF9B0F;font-weight:600">🛞 Gonflage</span>
+        <span style="background:#EF9B0F22;border:1px solid #EF9B0F;border-radius:8px;padding:5px 10px;font-size:12px;color:#EF9B0F;font-weight:600">⏰ 24h/24</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHAT -->
+  <div class="pane" id="pane-chat">
+    <div class="card-title" style="margin-bottom:10px">🤝 Chat Chauffeurs</div>
+    <div class="chat-messages" id="chat-messages"></div>
+    <div class="chat-input-row">
+      <input class="chat-input" id="chat-input" placeholder="Info route, bouchon, parking dispo…" type="text"/>
+      <button class="chat-send" id="chat-send">➤</button>
+    </div>
+    <div style="color:#9a7040;font-size:11px;margin-top:6px;text-align:center">💡 Partage tes infos avec les autres chauffeurs</div>
+  </div>
+
+  <!-- PROFIL -->
+  <div class="pane" id="pane-profil">
+    <div class="card" style="text-align:center">
+      <div class="profil-avatar" id="p-avatar">C</div>
+      <div class="profil-name" id="p-name">Chauffeur</div>
+      <div class="profil-email" id="p-email"></div>
+      <div id="p-gps" style="color:#16a34a;font-size:12px;display:none">📍 Position GPS active</div>
+    </div>
+
+    <!-- Modifier prénom -->
+    <div class="card">
+      <div class="sec-label">MON PRÉNOM</div>
+      <input class="form-input" id="nom-input" placeholder="Ton prénom" type="text"/>
+      <button class="btn-main" onclick="saveNom()">✅ Enregistrer</button>
+    </div>
+
+    <!-- Mot de passe -->
+    <div class="card">
+      <div class="sec-label">🔒 MOT DE PASSE</div>
+      <div id="mdp-msg" class="msg"></div>
+      <input class="form-input" id="mdp-actuel" placeholder="Mot de passe actuel" type="password"/>
+      <input class="form-input" id="mdp-nouveau" placeholder="Nouveau mot de passe" type="password"/>
+      <input class="form-input" id="mdp-confirm" placeholder="Confirmer le nouveau mot de passe" type="password"/>
+      <button class="btn-main" onclick="changerMdp()">🔒 Changer le mot de passe</button>
+    </div>
+
+    <!-- Thème -->
+    <div class="card">
+      <div class="sec-label">🎨 THÈME</div>
+      <div style="display:flex;gap:8px">
+        <button class="btn-sec" style="flex:1" onclick="setTheme(false)">☀️ Jour</button>
+        <button class="btn-sec" style="flex:1" onclick="setTheme(true)">🌙 Nuit</button>
+        <button class="btn-sec" style="flex:1" onclick="autoTheme()">🔄 Auto</button>
+      </div>
+    </div>
+
+    <!-- À venir -->
+    <div class="card">
+      <div class="sec-label">🚀 PROCHAINEMENT</div>
+      <div style="font-size:13px;color:#9a7040;line-height:2">
+        🔔 Alertes places disponibles<br>
+        🛣️ Saisie d'itinéraire complet<br>
+        🌙 Réservation de place<br>
+        📡 Prix carburant temps réel API
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- BOTTOM SHEET -->
+<div class="bs-overlay" id="bs-overlay"></div>
+<div class="bs-sheet" id="bs-sheet">
+  <div class="bs-handle"><div class="bs-handle-bar"></div></div>
+  <div class="bs-header">
+    <div class="bs-title" id="bs-title">Recherche</div>
+    <button class="bs-close" id="bs-close">✕ Fermer</button>
+  </div>
+  <iframe class="bs-iframe" id="bs-iframe" src="" allow="geolocation"></iframe>
+</div>
+
+<script>
+// ══ INSCRIPTION / BIENVENUE ══════════════════════════════════════════════════
+function checkFirstLaunch() {
+  try {
+    var saved = localStorage.getItem('tp_user');
+    if (!saved) {
+      // Première fois → inscription
+      document.getElementById('screen-register').style.display = 'flex';
+      // Focus auto sur le champ prénom
+      setTimeout(function() {
+        var inp = document.getElementById('reg-prenom');
+        if (inp) inp.focus();
+      }, 400);
+    } else {
+      // Déjà inscrit → écran bienvenue
+      var u = JSON.parse(saved);
+      showWelcome(u.nom || 'Chauffeur');
+    }
+  } catch(e) {
+    // En cas d'erreur → entrer directement
+    enterApp();
+  }
+}
+
+function doRegister() {
+  var inp = document.getElementById('reg-prenom');
+  var prenom = inp ? inp.value.trim() : '';
+  if (!prenom || prenom.length < 2) {
+    inp.style.borderColor = '#ef4444';
+    inp.placeholder = 'Entre ton prénom (min. 2 lettres)';
+    return;
+  }
+  // Sauvegarder
+  try { localStorage.setItem('tp_user', JSON.stringify({ nom: prenom })); } catch(e) {}
+  // Masquer inscription
+  document.getElementById('screen-register').style.display = 'none';
+  // Afficher bienvenue
+  showWelcome(prenom);
+}
+
+function showWelcome(prenom) {
+  var el = document.getElementById('welcome-msg');
+  if (el) el.textContent = 'Bienvenue ' + prenom + ' !';
+  document.getElementById('screen-welcome').style.display = 'flex';
+  // Auto-entrer après 2.5 secondes
+  setTimeout(enterApp, 2500);
+}
+
+function enterApp() {
+  document.getElementById('screen-welcome').style.display = 'none';
+  document.getElementById('screen-register').style.display = 'none';
+  // Mettre à jour le profil
+  try {
+    var u = JSON.parse(localStorage.getItem('tp_user') || '{}');
+    var nom = u.nom || 'Chauffeur';
+    setProfilUI(nom, '');
+    var inp = document.getElementById('nom-input');
+    if (inp) inp.value = nom;
+  } catch(e) {}
+}
+
+// ══ STATE ════════════════════════════════════════════════════════════════════
+var userPos = null;
+var rayonKm = 10; // Rayon par défaut 10 km
+var isNight = false;
+var chatInited = false;
+
+// ══ INIT ═════════════════════════════════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', function() {
+  // Vérifier si première utilisation
+  checkFirstLaunch();
+
+  // Thème auto
+  autoTheme();
+
+  // GPS auto
+  locateMe();
+
+  // Inscription - touche Entrée
+  var regInp = document.getElementById('reg-prenom');
+  if (regInp) {
+    regInp.addEventListener('keypress', function(e) {
+      if (e.key === 'Enter') doRegister();
+    });
+  }
+
+  // Nav buttons
+  var navBtns = document.querySelectorAll('.nav-btn');
+  navBtns.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var pane = btn.getAttribute('data-pane');
+      showPane(pane);
+    });
+  });
+
+  // GPS button
+  document.getElementById('gps-btn').addEventListener('click', locateMe);
+
+  // Theme button
+  document.getElementById('theme-btn').addEventListener('click', function() {
+    setTheme(!isNight);
+  });
+
+  // Bottom sheet close
+  document.getElementById('bs-close').addEventListener('click', closeSheet);
+  document.getElementById('bs-overlay').addEventListener('click', closeSheet);
+
+  // Chat send
+  document.getElementById('chat-send').addEventListener('click', sendMsg);
+  document.getElementById('chat-input').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') sendMsg();
+  });
+});
+
+// ══ NAV ══════════════════════════════════════════════════════════════════════
+function showPane(name) {
+  document.querySelectorAll('.pane').forEach(function(p) { p.classList.remove('active'); });
+  document.querySelectorAll('.nav-btn').forEach(function(b) { b.classList.remove('active'); });
+  var pane = document.getElementById('pane-' + name);
+  if (pane) pane.classList.add('active');
+  document.querySelectorAll('[data-pane="' + name + '"]').forEach(function(b) { b.classList.add('active'); });
+  if (name === 'chat' && !chatInited) initChat();
+}
+
+// ══ GPS ══════════════════════════════════════════════════════════════════════
+function locateMe() {
+  var btn = document.getElementById('gps-btn');
+  if (!navigator.geolocation) { btn.textContent = '❌ GPS'; return; }
+  btn.textContent = '⏳ GPS…';
+  navigator.geolocation.getCurrentPosition(
+    function(pos) {
+      userPos = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+      btn.textContent = '✅ GPS';
+      btn.style.background = '#16a34a';
+      var gpsEl = document.getElementById('p-gps');
+      if (gpsEl) gpsEl.style.display = 'block';
+    },
+    function() {
+      btn.textContent = '📍 GPS';
+      btn.style.background = '#EF9B0F';
+    },
+    { enableHighAccuracy: true, timeout: 12000 }
+  );
+}
+
+// ══ GOOGLE MAPS ══════════════════════════════════════════════════════════════
+function setRayon(km, btn) {
+  rayonKm = km;
+  // Mettre à jour boutons actifs
+  document.querySelectorAll('.rayon-btn').forEach(function(b) { b.classList.remove('active'); });
+  if (btn) btn.classList.add('active');
+}
+
+// Convertir rayon en zoom Google Maps
+function rayonToZoom(km) {
+  if (km <= 5)  return 14;
+  if (km <= 10) return 13;
+  if (km <= 20) return 12;
+  if (km <= 30) return 11;
+  if (km <= 50) return 11;
+  return 10;
+}
+
+function openMaps(query) {
+  var url;
+  if (userPos) {
+    var zoom = rayonToZoom(rayonKm);
+    url = 'https://www.google.com/maps/search/' + encodeURIComponent(query) + '/@' + userPos.lat + ',' + userPos.lng + ',' + zoom + 'z';
+  } else {
+    url = 'https://www.google.com/maps/search/' + encodeURIComponent(query);
+  }
+  window.location.href = url;
+}
+
+// ══ BOTTOM SHEET ══════════════════════════════════════════════════════════════
+function openSheet(title, url) {
+  // Ouvrir directement dans Safari
+  window.location.href = url;
+}
+
+function closeSheet() {
+  var sheet = document.getElementById('bs-sheet');
+  sheet.classList.remove('open');
+  setTimeout(function() {
+    sheet.style.display = 'none';
+    document.getElementById('bs-overlay').style.display = 'none';
+    document.getElementById('bs-iframe').src = '';
+  }, 320);
+}
+
+// ══ THÈME ════════════════════════════════════════════════════════════════════
+function setTheme(night) {
+  isNight = night;
+  document.body.classList.toggle('night', night);
+  document.getElementById('theme-btn').textContent = night ? '🌙' : '☀️';
+  try { localStorage.setItem('tp_theme', night ? 'night' : 'day'); } catch(e) {}
+}
+
+function autoTheme() {
+  try {
+    var saved = localStorage.getItem('tp_theme');
+    if (saved) { setTheme(saved === 'night'); return; }
+  } catch(e) {}
+  var h = new Date().getHours();
+  setTheme(h >= 21 || h < 6);
+}
+
+// ══ PROFIL ═══════════════════════════════════════════════════════════════════
+function setProfilUI(nom, email) {
+  var av = document.getElementById('p-avatar');
+  var pn = document.getElementById('p-name');
+  var pe = document.getElementById('p-email');
+  if (av) av.textContent = (nom || 'C')[0].toUpperCase();
+  if (pn) pn.textContent = nom || 'Chauffeur';
+  if (pe) pe.textContent = email || '';
+}
+
+function saveNom() {
+  var inp = document.getElementById('nom-input');
+  var nom = inp ? inp.value.trim() : '';
+  if (!nom) return;
+  setProfilUI(nom, '');
+  try { localStorage.setItem('tp_user', JSON.stringify({ nom: nom })); } catch(e) {}
+  inp.style.borderColor = '#16a34a';
+  setTimeout(function() { inp.style.borderColor = ''; }, 2000);
+}
+
+function changerMdp() {
+  var a = document.getElementById('mdp-actuel').value.trim();
+  var n = document.getElementById('mdp-nouveau').value.trim();
+  var c = document.getElementById('mdp-confirm').value.trim();
+  var msg = document.getElementById('mdp-msg');
+
+  if (!a || !n || !c) { showMsg(msg, 'Remplis tous les champs.', false); return; }
+  if (n.length < 4) { showMsg(msg, 'Mot de passe trop court (min. 4 caractères).', false); return; }
+  if (n !== c) { showMsg(msg, 'Les mots de passe ne correspondent pas.', false); return; }
+
+  try { localStorage.setItem('tp_pwd', btoa(n)); } catch(e) {}
+  showMsg(msg, '✅ Mot de passe changé !', true);
+  document.getElementById('mdp-actuel').value = '';
+  document.getElementById('mdp-nouveau').value = '';
+  document.getElementById('mdp-confirm').value = '';
+}
+
+function showMsg(el, txt, ok) {
+  el.textContent = txt;
+  el.className = 'msg ' + (ok ? 'ok' : 'err');
+  el.style.display = 'block';
+  setTimeout(function() { el.style.display = 'none'; }, 3000);
+}
+
+// ══ PRIX CARBURANT ════════════════════════════════════════════════════════════
+function loadFuel() {
+  var el = document.getElementById('fuel-content');
+  el.innerHTML = '<div style="text-align:center;padding:16px"><span class="spinner"></span>Chargement…</div>';
+
+  fetch('https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix_des_carburants_en_france_flux_instantane_v2/records?limit=5&select=prix_valeur,carburant_nom,ville&where=carburant_nom%3D%22Gazole%22&order_by=prix_valeur%20ASC')
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+      if (!data.results || !data.results.length) throw new Error();
+      var items = data.results;
+      var vals = items.map(function(i) { return parseFloat(i.prix_valeur); });
+      var min = Math.min.apply(null, vals);
+      var max = Math.max.apply(null, vals);
+      var avg = (vals.reduce(function(a,b){return a+b;},0)/vals.length).toFixed(3);
+      el.innerHTML =
+        '<div class="fuel-grid">' +
+        '<div class="fuel-box"><div class="fuel-lbl" style="color:#16a34a">MINI</div><div class="fuel-val" style="color:#16a34a">' + min.toFixed(3) + '</div><div class="fuel-unit">€/L</div></div>' +
+        '<div class="fuel-box"><div class="fuel-lbl" style="color:#EF9B0F">MOYENNE</div><div class="fuel-val" style="color:#EF9B0F">' + avg + '</div><div class="fuel-unit">€/L</div></div>' +
+        '<div class="fuel-box"><div class="fuel-lbl" style="color:#ef4444">MAXI</div><div class="fuel-val" style="color:#ef4444">' + max.toFixed(3) + '</div><div class="fuel-unit">€/L</div></div>' +
+        '</div>' +
+        '<div style="font-size:11px;color:#9a7040;text-align:center;margin-bottom:10px">⛽ Gazole — stations les moins chères</div>' +
+        items.map(function(i) {
+          return '<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #e0d5c5">' +
+            '<div style="font-size:13px;font-weight:600">' + (i.ville||'—') + '</div>' +
+            '<div style="font-size:17px;font-weight:900;color:#16a34a">' + parseFloat(i.prix_valeur).toFixed(3) + '€</div>' +
+            '</div>';
+        }).join('') +
+        '<button class="btn-sec" style="margin-top:10px" onclick="loadFuel()">🔄 Actualiser</button>' +
+        '<button class="btn-sec" onclick="openSheet(\'Prix officiels\',\'https://www.prix-carburants.gouv.fr\')">🔗 Site officiel</button>';
+    })
+    .catch(function() {
+      el.innerHTML =
+        '<div class="fuel-grid">' +
+        '<div class="fuel-box"><div class="fuel-lbl" style="color:#EF9B0F">GAZOLE PRO</div><div class="fuel-val" style="color:#EF9B0F">~1.18</div><div class="fuel-unit">€/L</div></div>' +
+        '<div class="fuel-box"><div class="fuel-lbl" style="color:#3b82f6">ADBLUE</div><div class="fuel-val" style="color:#3b82f6">~0.41</div><div class="fuel-unit">€/L</div></div>' +
+        '</div>' +
+        '<div style="font-size:11px;color:#9a7040;text-align:center;margin-bottom:10px">Prix moyens estimés (réseau indisponible)</div>' +
+        '<button class="btn-sec" onclick="openSheet(\'Prix officiels\',\'https://www.prix-carburants.gouv.fr\')">🔗 Site officiel gouvernement</button>';
+    });
+}
+
+// ══ CHAT ═════════════════════════════════════════════════════════════════════
+var chatMsgs = [
+  { nom:'Marc D.', msg:'Bouchon A35 direction Strasbourg km 12, prévoir +20 min ⚠️', mine:false },
+  { nom:'Pedro M.', msg:'Parking Aire des Salines A36 : encore 8 places dispo ce soir 👍', mine:false },
+  { nom:'Thierry V.', msg:'Station AS24 Dole fermée pompe 2, les autres OK', mine:false },
+  { nom:'Ahmed K.', msg:'Route N83 verglas ce matin entre Colmar et Mulhouse, faites gaffe ❄️', mine:false },
+  { nom:'Bruno F.', msg:'Qui connait un bon parking sécurisé côté Lyon ?', mine:false },
+  { nom:'Gilles M.', msg:'@Bruno → Parking Corbas A46 sortie 17, gardé 24h 👌', mine:false },
+];
+
+function initChat() {
+  if (chatInited) return;
+  chatInited = true;
+  var el = document.getElementById('chat-messages');
+  if (!el) return;
+  el.innerHTML = '';
+  chatMsgs.forEach(function(m) { appendMsg(m.nom, m.msg, m.mine); });
+}
+
+function appendMsg(nom, msg, mine) {
+  var el = document.getElementById('chat-messages');
+  if (!el) return;
+  var now = new Date().toLocaleTimeString('fr-FR', { hour:'2-digit', minute:'2-digit' });
+  var div = document.createElement('div');
+  div.className = 'chat-row' + (mine ? ' me' : '');
+  div.innerHTML =
+    '<div class="chat-name">' + (mine ? 'Toi' : nom) + ' · ' + now + '</div>' +
+    '<div class="chat-bubble ' + (mine ? 'mine' : 'other') + '">' + msg + '</div>';
+  el.appendChild(div);
+  el.scrollTop = el.scrollHeight;
+}
+
+function sendMsg() {
+  var inp = document.getElementById('chat-input');
+  var msg = inp ? inp.value.trim() : '';
+  if (!msg) return;
+  try {
+    var nom = JSON.parse(localStorage.getItem('tp_user') || '{}').nom || 'Toi';
+    appendMsg(nom, msg, true);
+  } catch(e) {
+    appendMsg('Toi', msg, true);
+  }
+  inp.value = '';
+  // Réponse auto
+  setTimeout(function() {
+    var reps = ['Merci pour l\'info ! 👍', 'Bonne route ! 🚛', 'Noté, merci !', 'OK super 👌', 'Merci chef ! 💪'];
+    appendMsg('Marc D.', reps[Math.floor(Math.random() * reps.length)], false);
+  }, 2000);
+}
+</script>
+</body>
+</html>
